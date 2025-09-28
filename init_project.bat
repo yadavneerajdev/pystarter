@@ -88,6 +88,7 @@ echo python = "^3.8"
 echo
 echo [tool.poetry.dev-dependencies]
 echo pytest = "^7.0"
+echo pytest-cov = "^4.0"
 echo
 echo [build-system]
 echo requires = ["poetry-core"]

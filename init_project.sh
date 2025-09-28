@@ -91,6 +91,7 @@ python = "^3.10"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^7.0"
+pytest-cov = "^4.0"
 black = "^24.0"
 isort = "^5.12"
 flake8 = "^6.0"
